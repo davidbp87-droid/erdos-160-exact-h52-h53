@@ -5,10 +5,16 @@ Let $h(N)$ be the least $k$ such that $\{1,\dots,N\}$ can be coloured
 with $k$ colours so that every four-term arithmetic progression contains
 at least three distinct colours (Erdős Problem #160).
 
-- $h(52)=h(53)=6$, extending the previously certified exact table
-  ($h(N)=6$ for $36\le N\le51$) by two values.
+- $h(52)=h(53)=6$. The previously certified exact table stopped at
+  $h(N)=6$ for $36\le N\le51$; however, a December 2026 page
+  (Davis, itsdavis.com, finite bounds for #160) already uses a
+  6-colour interval word of length 53 from Scott Schluer's data
+  (palette/endpoint pair $(6,53)$), so the upper bound $h(53)\le6$
+  was already available there. Our colouring is an independent
+  certificate and we state the exact values explicitly.
 - $h(70)\le7$, extending the previously recorded local-search upper
-  bound $h(N)\le7$ for $N\le66$ to $N\le70$.
+  bound $h(N)\le7$ for $N\le66$ to $N\le70$ (no 7-colour word of
+  length $>66$ was found in searches on 2026-12-23).
 
 The 6-colouring of $\{1,\dots,53\}$ (`witness_N53_k6.txt`, colours
 0–5, class sizes 9,9,9,9,8,9):
@@ -54,10 +60,12 @@ most 564 of the 1,001 four-term progressions in $\{1,\dots,79\}$ is
 simultaneously 7-colourable, explicitly leaving $h(79)$ undecided;
 10–12 December 2026 claims (itsdavis/solved-conjectures) give a
 subpolynomial upper bound for $h(N)$, leaving the growth rate open.
-Neither extends the exact table. Targeted searches on 2026-12-23 for
-$h(52)$, $h(60)$, $h(66)$ and OEIS A402186 found no exact values beyond
-$N=51$ and no 7-colour witness beyond $N=66$. If such a witness exists
-unindexed, our colourings still stand as independent certificates.
+Targeted searches on 2026-12-23 initially found no exact values beyond
+$N=51$; a later search the same day found the Davis finite-bounds page
+above, whose $(6,53)$ pair (Schluer's word) already implies
+$h(52)=h(53)=6$ given the prior lower bound. We correct the novelty
+claim accordingly: the new content here is the independent explicit
+certificate, the exact-value statement, and $h(70)\le7$.
 
 ## Method
 

@@ -34,9 +34,11 @@ exact table (h=6 on 36–51) and the recorded bound h(N)≤7 for N≤66.
    recorded here that timeouts are not evidence.
 6. **Novelty.** December 2026 adjacent work (pfau3b 7-colour/79-position
    partial; subpolynomial upper-bound claims) is disclosed in README.
-   Searches 2026-12-23 found no exact values beyond 51 and no
-   7-colour witness beyond 66. Priority is claimed only relative to
-   that search.
+   A later search on 2026-12-23 found Davis's finite-bounds page using
+   Scott Schluer's 6-colour word of length 53 (pair (6,53)), so
+   h(53)≤6 was already available; novelty for h(52)=h(53)=6 is NOT
+   claimed. The claimed advance is h(70)≤7 (no 7-colour witness beyond
+   66 found) plus independent certificates.
 7. **Prize/completeness.** No prize attaches to #160 as far as the
    problem page/board show; growth of h(N) remains open. Finite
    partial only.

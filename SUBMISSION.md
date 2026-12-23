@@ -2,10 +2,12 @@
 
 **Claim.** With h(N) the least number of colours colouring {1,…,N} so
 every four-term arithmetic progression contains at least three distinct
-colours: h(52)=h(53)=6, extending the certified exact table
-(h(N)=6 for 36≤N≤51, SciNet 2026-07-27 / Erdős Problem a Day
-2026-10-13) by two values; and h(70)≤7, extending the recorded
-local-search bound h(N)≤7 for N≤66. Finite partial result only: the
+colours: h(52)=h(53)=6 (certified exact table previously to N=51;
+a 6-colour word of length 53 from Scott Schluer's data already appears
+in Davis's December 2026 finite-bounds page, palette/endpoint pair
+(6,53), so this is an independent certificate and explicit exact
+statement), and h(70)≤7, extending the recorded local-search bound
+h(N)≤7 for N≤66. Finite partial result only: the
 growth of h(N) remains open, h(54)∈{6,7} is not determined here, and
 no prize attaches to #160.
 
@@ -26,8 +28,9 @@ no SAT claim is made.
 **Prior record / December disclosure.** Adjacent December 2026 work:
 VERIFIED submission pfau3b (7 colours, any ≤564 of 1,001 APs in
 {1,…,79}, h(79) undecided) and 10–12 Dec subpolynomial upper-bound
-claims; neither extends the exact table. Searches on 2026-12-23 found
-no exact values beyond N=51 and no 7-colour witness beyond N=66.
+claims; neither extends the exact table. Searches on 2026-12-23 found no 7-colour witness beyond N=66; the
+(6,53) word above was found in a later search the same day and is
+credited here.
 
 **Repository.** https://github.com/davidbp87-droid/erdos-160-exact-h52-h53
 (witnesses, checkers, search code, README, adversarial self-audit,
