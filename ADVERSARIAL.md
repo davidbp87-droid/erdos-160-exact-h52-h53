@@ -1,7 +1,9 @@
 # Adversarial self-audit — Erdős #160 exact values (2026-12-23)
 
-Claim attacked: h(52)=h(53)=6 and h(70)≤7, extending the certified
-exact table (h=6 on 36–51) and the recorded bound h(N)≤7 for N≤66.
+Claim attacked: h(70)≤7, extending the recorded bound h(N)≤7 for
+N≤66, together with independent certificates for h(52)=h(53)=6
+(already listed in OEIS A402186 since 14 November; see correction
+note dated 2026-12-24, verdict VERIFIED ehxfw0, in README.md).
 
 1. **Witness validity.** Both colourings are checked by two independent
    programs with different AP enumerations (by difference; by all
@@ -37,8 +39,12 @@ exact table (h=6 on 36–51) and the recorded bound h(N)≤7 for N≤66.
    A later search on 2026-12-23 found Davis's finite-bounds page using
    Scott Schluer's 6-colour word of length 53 (pair (6,53)), so
    h(53)≤6 was already available; novelty for h(52)=h(53)=6 is NOT
-   claimed. The claimed advance is h(70)≤7 (no 7-colour witness beyond
-   66 found) plus independent certificates.
+   claimed. Correction (2026-12-24, verdict VERIFIED ehxfw0): OEIS
+   A402186 already lists h(52)=h(53)=6 since 14 November. The
+   contribution to present is the colouring of 70 with 7 colours,
+   i.e. h(70)≤7 (no 7-colour witness beyond 66 found); the
+   6-colourings are independent certificates for already-listed
+   values.
 7. **Prize/completeness.** No prize attaches to #160 as far as the
    problem page/board show; growth of h(N) remains open. Finite
    partial only.
